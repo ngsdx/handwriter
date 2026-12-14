@@ -1,0 +1,7 @@
+__pycache__/
+*.pack
+letters_check.png
+output*.pdf
+*.jpg
+*.jpeg
+*.png
